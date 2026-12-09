@@ -6,7 +6,9 @@
 
 
 /*---- common colors------*/
-
+.bg-white{
+    background-color: white;
+}
 .text-white{
     color:white;
 }
