@@ -1,0 +1,75 @@
+/* container */
+.bg-dark-gray{
+    background-color: #DBE0E6;
+}
+/* ----------------------------------- */
+
+
+/*---- common colors------*/
+
+.text-white{
+    color:white;
+}
+/* section headers */
+.text-dark-blue{
+    color: #0B3D73;
+}
+
+/* anchor backgrounds */
+.bg-light-blue{
+    background-color: #2A5685;
+}
+
+/* anchor border */
+
+.border-light-blue{
+    border: #38608C 1px solid;
+}
+
+
+/* section headers border bottom */
+.border-bottom-light-blue{
+    border-bottom: #0B3D73 1px solid;
+}
+/* ----------------------------------- */
+/* head */
+.bg-blue{
+    background-color: #18487B;
+}
+
+
+.text-light-blue{
+    color: #97A2AF;
+}
+
+/* ----------------------------------- */
+/* skills */
+/* section bg */
+.bg-light-gray{
+    background-color: #FDFDFD;
+}
+
+
+/* inner card background*/
+.bg-sky-blue{
+    background-color: 
+    #F6FAFF;
+}
+
+/* inner card text color */
+.text-blue{
+    color: #0B65BF;
+}
+
+/* ----------------------------------- */
+
+/* experience */
+/* card border left border */
+.border-left-dark-blue{
+    border-left: #18487B 3px solid;
+}
+/* ----------------------------------- */
+/* footer */
+.bg-very-dark-blue{
+    background-color: #071A35;
+}

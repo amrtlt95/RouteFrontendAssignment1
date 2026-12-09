@@ -1,0 +1,61 @@
+/* float */
+
+.float-left{
+    float: left;
+}
+
+.clear-fix{
+    clear: both;
+}
+/* ----------------------------------- */
+/* margin */
+.margin-inline-auto{
+     margin-inline: auto;
+}
+
+.margin-top-30px{
+    margin-block: 30px;
+}
+
+.margin-bottom-30px{
+    margin-bottom: 30px;
+}
+.margin-inline-end-5px{
+    margin-inline-end: 5px;
+}
+/* ----------------------------------- */
+/* width */
+.width-85{
+    width: 85%;
+   
+}
+/* ----------------------------------- */
+/* padding */
+.padding-50px{
+    padding: 50px;
+}
+.padding-10px{
+    padding: 10px;
+}
+/* ----------------------------------- */
+
+/* text */
+.text-center{
+    text-align: center;
+}
+/* ----------------------------------- */
+/* border-radius */
+.circle{
+    border-radius: 50%;
+}
+.border-radius-15px{
+    border-radius: 15px;
+}
+/* ----------------------------------- */
+/* display */
+
+/* ----------------------------------- */
+/* overflow */
+.overflow-hidden{
+    overflow: hidden;
+}
