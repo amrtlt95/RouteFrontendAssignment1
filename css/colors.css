@@ -41,7 +41,8 @@
 
 
 .text-light-blue{
-    color: #97A2AF;
+    /* color: #97A2AF; */
+    color: #B9DCFF;
 }
 
 /* ----------------------------------- */
@@ -69,6 +70,10 @@
 /* card border left border */
 .border-left-dark-blue{
     border-left: #18487B 3px solid;
+}
+
+.bg-gray{
+    background-color: #F8FAFC;
 }
 /* ----------------------------------- */
 /* footer */
